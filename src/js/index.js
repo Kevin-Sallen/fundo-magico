@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded", function () {
             applyGeneratedPreview(data.html, data.css);
 
         } catch (error) {
-            console.error("Erro ao gerar o fundo:", err);
+            console.error("Erro ao gerar o fundo:", error);
 
             htmlCode.textContent = "Nao consegui gerar o HTML. Tente novamente.";
 

@@ -1,0 +1,6 @@
+:root {
+  --electric-border-color: #dd4848;
+  --electric-light-color: oklch(from var(--electric-border-color) l c h);
+  --gradient-color: oklch(from var(--electric-border-color) 0.2 calc(c / 2) h / 0.8);
+  --color-neutral-900: oklch(0% 0 0);
+}
